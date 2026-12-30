@@ -1,11 +1,13 @@
 # Carbendazim-resistance-analysis
 Beta-tubulin gene and protein analysis for carbendazim resistance
+
 ##Aim:
 To check carbendazim resistance in beta -tubulin gene and protein
 ##Sequences used:
 Botrytis cinerea beta -tubulin gene
 Botryotinia fuckeliana beta -tubulin gene
 Note:Both are the name of same fungi.
+
 ##Tools Used:
 NCBI,EMBOSS NEEDLE,EMBOSS WATER 
 ##RESULTS:
