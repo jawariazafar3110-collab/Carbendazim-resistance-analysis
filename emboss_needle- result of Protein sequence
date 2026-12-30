@@ -1,0 +1,77 @@
+########################################
+# Program: needle
+# Rundate: Wed 30 Dec 2026 14:25:21
+# Commandline: needle
+#    -auto
+#    -stdout
+#    -asequence emboss_needle-I20261230-142518-0249-23732020-p1m.asequence
+#    -bsequence emboss_needle-I20261230-142518-0249-23732020-p1m.bsequence
+#    -datafile EBLOSUM62
+#    -gapopen 10.0
+#    -gapextend 0.5
+#    -endopen 10.0
+#    -endextend 0.5
+#    -aformat3 pair
+#    -sprotein1
+#    -sprotein2
+# Align_format: pair
+# Report_file: stdout
+########################################
+
+#=======================================
+#
+# Aligned_sequences: 2
+# 1: EMBOSS_001
+# 2: EMBOSS_001
+# Matrix: EBLOSUM62
+# Gap_penalty: 10.0
+# Extend_penalty: 0.5
+#
+# Length: 447
+# Identity:     446/447 (99.8%)
+# Similarity:   447/447 (100.0%)
+# Gaps:           0/447 ( 0.0%)
+# Score: 2349.0
+# 
+#
+#=======================================
+
+EMBOSS_001         1 MREIVHLQTGQCGNQIGAAFWQTISGEHGLDGSGVYNGTSDLQLERMNVY     50
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001         1 MREIVHLQTGQCGNQIGAAFWQTISGEHGLDGSGVYNGTSDLQLERMNVY     50
+
+EMBOSS_001        51 FNEASGNKYVPRAVLVDLEPGTMDAVRAGPFGQLFRPDNFVFGQSGAGNN    100
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001        51 FNEASGNKYVPRAVLVDLEPGTMDAVRAGPFGQLFRPDNFVFGQSGAGNN    100
+
+EMBOSS_001       101 WAKGHYTEGAELVDQVLDVVRREAEGCDCLQGFQITHSLGGGTGAGMGTL    150
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       101 WAKGHYTEGAELVDQVLDVVRREAEGCDCLQGFQITHSLGGGTGAGMGTL    150
+
+EMBOSS_001       151 LISKIREEFPDRMMATFSVVPSPKVSDTVVEPYNATLSVHQLVENSDETY    200
+                     |||||||||||||||||||||||||||||||||||||||||||||||||:
+EMBOSS_001       151 LISKIREEFPDRMMATFSVVPSPKVSDTVVEPYNATLSVHQLVENSDETF    200
+
+EMBOSS_001       201 CIDNEALYDICMRTLKLSNPSYGDLNHLVSAVMSGVTTCLRFPGQLNSDL    250
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       201 CIDNEALYDICMRTLKLSNPSYGDLNHLVSAVMSGVTTCLRFPGQLNSDL    250
+
+EMBOSS_001       251 RKLAVNMVPFPRLHFFMVGFAPLTSRGAHSFRAVTVPELTQQMYDPKNMM    300
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       251 RKLAVNMVPFPRLHFFMVGFAPLTSRGAHSFRAVTVPELTQQMYDPKNMM    300
+
+EMBOSS_001       301 AASDFRNGRYLTCSAIFRGKVSMKEVEDQMRNVQNKNSSYFVEWIPNNVQ    350
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       301 AASDFRNGRYLTCSAIFRGKVSMKEVEDQMRNVQNKNSSYFVEWIPNNVQ    350
+
+EMBOSS_001       351 TALCSIPPRGLKMSSTFVGNSTSIQELFKRVGDQFTAMFRRKAFLHWYTG    400
+                     ||||||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       351 TALCSIPPRGLKMSSTFVGNSTSIQELFKRVGDQFTAMFRRKAFLHWYTG    400
+
+EMBOSS_001       401 EGMDEMEFTEAESNMNDLVSEYQQYQDASISEGEEEYEEEVPIEGEE    447
+                     |||||||||||||||||||||||||||||||||||||||||||||||
+EMBOSS_001       401 EGMDEMEFTEAESNMNDLVSEYQQYQDASISEGEEEYEEEVPIEGEE    447
+
+
+#---------------------------------------
+#---------------------------------------
